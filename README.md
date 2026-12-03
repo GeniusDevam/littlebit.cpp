@@ -113,6 +113,10 @@ Packed and unpacked used the same synthetic checkpoint at a target of 0.1 BPW.
 | Qwen2.5-0.5B | Unpacked FP32 | 7.58 (5.98–9.16) | 8.57 (7.06–9.27) | 1297.7 (1297.6–1298.0) |
 | Qwen2.5-0.5B | Dense BF16 | 5.92 (4.19–7.83) | 7.27 (5.65–7.77) | 1386.6 (1378.4–1386.7) |
 
+Baseline and revised timings were collected in separate measurement blocks. The dense and
+unpacked controls also ran faster in the revised block, so these measurements do not
+isolate the kernel change's contribution to end-to-end throughput.
+
 Example projection latencies in milliseconds. The packed and unpacked variants include
 both sign stages per path, plus scaling and call overhead.
 
