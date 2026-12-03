@@ -142,6 +142,11 @@ These CPU runs used the laptop above with 3.8 GiB of WSL RAM and 1.0 GiB of swap
 Peak RSS was 1.24 GiB to load, 2.48 GiB during the throughput run and 2.81 GiB
 during perplexity. The perplexity values are cumulative after each 2,048-token WikiText-2
 window, using the same token IDs and second-half scoring rule as littlebit-gguf r3.
+The text is the [WikiText-2 raw test split](https://huggingface.co/datasets/Salesforce/wikitext/tree/b08601e04326c79dfdd32d625aee71d232d685c3/wikitext-2-raw-v1)
+with its rows joined by newlines (1,292,013 bytes, SHA-256
+`aca2f46735043bcfd0a44eca981d04627b9cdf74c4c9a04bf0856d04066f58fc`). Runs that join the
+rows with nothing (1,287,656 bytes) score a slightly different text, so their values
+are not directly comparable with these.
 Measured window times ranged from 6.9 to 9.5 minutes.
 
 | Runtime and table format | Window 1 | Window 2 | Window 3 | Window 4 |
